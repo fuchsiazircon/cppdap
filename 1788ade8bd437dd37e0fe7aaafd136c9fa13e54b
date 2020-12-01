@@ -56,6 +56,30 @@
       },
       "revId": "1788ade8bd437dd37e0fe7aaafd136c9fa13e54b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "386173ec_31819db9",
+        "filename": "src/json_serializer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 225,
+      "author": {
+        "id": 35903
+      },
+      "writtenOn": "2020-12-01T17:58:51Z",
+      "side": 1,
+      "message": "Ack. I\u0027ll wait for the upstream to merge and pull the latest version instead of merging this. Thanks for the quick review.",
+      "parentUuid": "0c41677b_3f8a19d2",
+      "range": {
+        "startLine": 225,
+        "startChar": 12,
+        "endLine": 225,
+        "endChar": 67
+      },
+      "revId": "1788ade8bd437dd37e0fe7aaafd136c9fa13e54b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
