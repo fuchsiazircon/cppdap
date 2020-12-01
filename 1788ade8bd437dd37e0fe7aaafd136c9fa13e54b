@@ -16,6 +16,46 @@
       "message": "Looks good - let me quickly upstream these changes (I\u0027ll add support to switch between the JSON libraries).",
       "revId": "1788ade8bd437dd37e0fe7aaafd136c9fa13e54b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6ee35192_9f02a10f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 56224
+      },
+      "writtenOn": "2020-12-01T16:54:55Z",
+      "side": 1,
+      "message": "Thank you for this!\nI\u0027ve upstreamed most of this to https://github.com/google/cppdap/pull/52, which supports both JSON libraries. You\u0027ll want to compile the rapid_json_serializer.cpp file.",
+      "revId": "1788ade8bd437dd37e0fe7aaafd136c9fa13e54b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0c41677b_3f8a19d2",
+        "filename": "src/json_serializer.cpp",
+        "patchSetId": 1
+      },
+      "lineNbr": 225,
+      "author": {
+        "id": 56224
+      },
+      "writtenOn": "2020-12-01T16:54:55Z",
+      "side": 1,
+      "message": "Note: This needs the allocator, otherwise it won\u0027t copy and will just make a reference to a temporary, leading to undefined behaviour during the serialization.",
+      "range": {
+        "startLine": 225,
+        "startChar": 12,
+        "endLine": 225,
+        "endChar": 67
+      },
+      "revId": "1788ade8bd437dd37e0fe7aaafd136c9fa13e54b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
