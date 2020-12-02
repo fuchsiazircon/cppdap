@@ -35,6 +35,23 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c90388cc_805d0128",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 21195
+      },
+      "writtenOn": "2020-12-02T20:53:27Z",
+      "side": 1,
+      "message": "Cool! I\u0027m assuming that Ben and Dangyi are sufficient to review. Let me know if you think I should look at something specifically.",
+      "revId": "1788ade8bd437dd37e0fe7aaafd136c9fa13e54b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "aa190ce7_ec8c5b37",
