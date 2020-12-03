@@ -69,6 +69,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "04833d86_f828e9ee",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 21195
+      },
+      "writtenOn": "2020-12-03T23:28:41Z",
+      "side": 1,
+      "message": "I\u0027m excited to see you\u0027re making progress on this!",
+      "parentUuid": "d64f39ad_b3a072a6",
+      "revId": "1788ade8bd437dd37e0fe7aaafd136c9fa13e54b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "aa190ce7_ec8c5b37",
