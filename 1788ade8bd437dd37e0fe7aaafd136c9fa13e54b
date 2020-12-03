@@ -52,6 +52,23 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d64f39ad_b3a072a6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 35903
+      },
+      "writtenOn": "2020-12-03T17:24:10Z",
+      "side": 1,
+      "message": "Thank you all for the reviews! Thanks Ben for merging the changes. I\u0027m currently working on getting the upstream changes into the repo and will create a patch-set with only fuchsia changes once that is done.",
+      "revId": "1788ade8bd437dd37e0fe7aaafd136c9fa13e54b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "aa190ce7_ec8c5b37",
