@@ -33,10 +33,7 @@ static_library("cppdap") {
 
   public_configs = [ ":includes" ]
 
-  deps = [
-    # TODO(fxbug.dev/57392): Move it back to //third_party once unification completes.
-    "//zircon/third_party/rapidjson",
-  ]
+  deps = [ "//third_party/rapidjson" ]
 }
 
 if (is_host) {
