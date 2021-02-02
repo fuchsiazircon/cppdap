@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6c8d6a3d_5c5daa10",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 12756
+      },
+      "writtenOn": "2021-02-02T02:14:37Z",
+      "side": 1,
+      "message": "I didn\u0027t find the owner of this file. And this repo does not have CQ. The change was locally tested with `fx set core.x64`.",
+      "revId": "47f9c46b3533ca22d899461be1fa91d0af765b30",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
