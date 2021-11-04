@@ -32,7 +32,7 @@ static_library("cppdap") {
   cflags = [ "-DCPPDAP_JSON_RAPID" ]
 
   # Suppress warnings that Fuchsia build adds
-  cflags += [ "-Wno-extra-semi" ]
+  configs += [ "//build/config:Wno-extra-semi" ]
 
   public_configs = [ ":includes" ]
 
