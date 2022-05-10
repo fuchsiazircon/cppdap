@@ -31,7 +31,21 @@
 #include <unordered_map>
 #include <vector>
 
+#include <iostream>
+#include <fstream>
+
 namespace {
+
+int writeCount = 0;
+void writeDebug(const std::string &info, const std::string &data) {
+  auto flags = writeCount++ ? std::ios::out | std::ios::app : std::ios::out;
+  std::ofstream fp;
+  fp.open ("/tmp/dap.out", flags);
+  fp << info << "   ";
+  fp << data;
+  fp << "\n";
+  fp.close();
+}
 
 class Impl : public dap::Session {
  public:
@@ -108,6 +122,7 @@ class Impl : public dap::Session {
         })) {
       return false;
     }
+    writeDebug("sendA >>>", s.dump());
     return send(s.dump());
   }
 
@@ -123,6 +138,7 @@ class Impl : public dap::Session {
         })) {
       return false;
     }
+    writeDebug("sendB >>>", s.dump());
     return send(s.dump());
   }
 
@@ -277,6 +293,7 @@ class Impl : public dap::Session {
   };  // EventHandlers
 
   Payload processMessage(const std::string& str) {
+    writeDebug("getMessage <<<", str);
     auto d = dap::json::Deserializer(str);
     dap::string type;
     if (!d.field("type", &type)) {
@@ -348,6 +365,7 @@ class Impl : public dap::Session {
                        return typeinfo->serialize(s, data);
                      });
             });
+            writeDebug("onSuccess >>>", s.dump());
             send(s.dump());
 
             if (auto handler = handlers.responseSent(typeinfo)) {
@@ -365,6 +383,7 @@ class Impl : public dap::Session {
                      fs->field("command", command) &&
                      fs->field("message", error.message);
             });
+            writeDebug("onError >>>", s.dump());
             send(s.dump());
 
             if (auto handler = handlers.responseSent(typeinfo)) {
